@@ -1,5 +1,5 @@
 # Overview
-My Technical Writing Career began while I studied for a PhD degree in Solid State Physics / Microelectronic Engineering.
+My Technical Writing Career began while I studied for a PhD degree in Solid State Physics / Microelectronic Engineering. After my PhD, I worked as a postdoc researcher at the universities of Liverpool and Southampton. Through these experiences, I honed my analytical and technical writing skills. Also, I have created, maintained and produced release notes for software products using structured authoring in Adobe Framemaker software (DITA/XML).
 
 ## A Sample of My Published Journal Papers
 I have published 27 engineering journal papers while affiliated with universities in the United Kingdom and South Korea. Here, I present seven of them in the table below:
