@@ -13,3 +13,5 @@ I have published 27 engineering journal papers while affiliated with universitie
 | 18 | Gary P. Kennedy, Kwang-Young Lim and Young-Wook Kim, “_Effect of Additive Composition on Porosity and Flexural Strength of Porous Self-Bonded SiC Ceramics_”, J. Ceram. Soc. Japan Vol. 118, No. 9, pp. 810-813, Sep. (2010).|
 | 23 | Minxing Piao, Gyu-Tae Kim, Gary P. Kennedy, Usrzula Dettlaff-Weglikowska, and Siegmar Roth, “_Thermoelectric properties of single walled carbon nanotube networks in polycarbonate matrix_”, Physica Status Solidi B Vol. 250 No. 8, pp.1468-1473 (2013).|
 | 24 | Jong-Kwon Lee, Shiro Yamazaki, Hoyeol Yun, Jinwoo Park, Gary Kennedy, Gyu-Tae Kim, Oswald Pietzsch, Roland Wiesendanger, SangWook Lee, Suklyun Hong, Urszula Dettlaff-Weglikowska, Siegmar Roth, “_Modification of electrical properties of graphene by substrate-induced nano-modulation_”, Nano Letters, Vol. 13, No. 8, pp. 3494-3500, (2013).|
+
+For further information, please contact: [gary_jy@hotmail.com](mailto:gary_jy@hotmail.com)
